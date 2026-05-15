@@ -1,0 +1,28 @@
+.form-card { position: sticky; top: 80px; }
+
+.title-icon {
+  width: 28px; height: 28px;
+  border-radius: 7px;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+
+.title-icon--purple { background: var(--primary-light); color: var(--primary-dark); }
+.title-icon--blue { background: #dbeafe; color: #1d4ed8; }
+.title-icon--green { background: var(--success-light); color: var(--success-dark); }
+.title-icon--orange { background: var(--warning-light); color: #b45309; }
+
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+
+.optional-label {
+  font-size: 0.7rem;
+  font-weight: 400;
+  color: var(--gray-400);
+  text-transform: none;
+  letter-spacing: 0;
+  margin-left: 0.3rem;
+}
+
+@media (max-width: 500px) {
+  .form-row { grid-template-columns: 1fr; }
+}

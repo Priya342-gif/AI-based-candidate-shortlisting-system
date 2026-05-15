@@ -1,0 +1,3 @@
+.match-form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.results-section { margin-top: 1.5rem; display: flex; flex-direction: column; gap: 1.25rem; }
+@media (max-width: 600px) { .match-form-grid { grid-template-columns: 1fr; } }

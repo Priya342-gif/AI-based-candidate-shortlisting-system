@@ -1,0 +1,54 @@
+.app { min-height: 100vh; display: flex; flex-direction: column; background: #f8fafc; }
+
+/* ── TAB BAR ── */
+.tab-bar {
+  background: rgba(255,255,255,0.9);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--gray-200);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.tabs { display: flex; gap: 0.25rem; padding: 0.6rem 0; }
+
+.tab-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 1.1rem;
+  border: none;
+  background: transparent;
+  border-radius: var(--radius);
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--gray-500);
+  transition: all 0.15s ease;
+  letter-spacing: -0.01em;
+}
+
+.tab-btn:hover { background: var(--gray-100); color: var(--gray-700); }
+
+.tab-btn.active {
+  background: var(--primary-light);
+  color: var(--primary-dark);
+  font-weight: 600;
+  box-shadow: inset 0 0 0 1px var(--primary-border);
+}
+
+/* ── MAIN CONTENT ── */
+.main-content { padding: 2rem 0; flex: 1; }
+
+.two-col {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.single-col { max-width: 860px; margin: 0 auto; width: 100%; }
+
+@media (max-width: 900px) {
+  .two-col { grid-template-columns: 1fr; }
+  .container { padding: 0 1rem; }
+}

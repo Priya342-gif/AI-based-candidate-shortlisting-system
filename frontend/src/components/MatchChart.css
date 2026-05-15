@@ -1,0 +1,14 @@
+.chart-card { }
+
+.chart-tooltip {
+  background: white;
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius);
+  padding: 0.65rem 0.9rem;
+  box-shadow: var(--shadow-lg);
+  min-width: 120px;
+}
+
+.tooltip-name { font-size: 0.8rem; font-weight: 600; color: var(--gray-700); margin-bottom: 0.25rem; }
+.tooltip-score { font-size: 1rem; font-weight: 800; letter-spacing: -0.02em; }
+.tooltip-tier { font-size: 0.7rem; font-weight: 600; margin-top: 0.2rem; text-transform: uppercase; letter-spacing: 0.05em; }
